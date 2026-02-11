@@ -1,0 +1,24 @@
+{
+  "access_token": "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",
+  "token_type": "bearer",
+  "refresh_token": "nrt_148575379384BDimBhjaq4xIme59ieiYfBbeJ2LVt2Q1ns",
+  "bot_id": "30137594-0992-818c-994d-002727fab8e9",
+  "workspace_name": "Wider View",
+  "workspace_icon": "https://s3-us-west-2.amazonaws.com/public.notion-static.com/c2075b48-8e94-4cf6-9961-4ea88df4def9/WV_Favicon.png",
+  "workspace_id": "b431a570-7c3d-4f0c-a31f-44b062a5f210",
+  "owner": {
+    "type": "user",
+    "user": {
+      "object": "user",
+      "id": "af0e9de0-90db-45c4-b3de-aeb371253edc",
+      "name": "Paradygma",
+      "avatar_url": "https://lh3.googleusercontent.com/a/AEdFTp6Sd8ak-n4U5BGW_vIU7WIvbVJk8amsYue_n1YK=s100",
+      "type": "person",
+      "person": {
+        "email": "daniele@paradygma.tech"
+      }
+    }
+  },
+  "duplicated_template_id": null,
+  "request_id": "7136224b-4be8-4e8c-9fd0-bdd401033a51"
+}
